@@ -38,7 +38,7 @@ Vocês deverão criar quatro repositórios:
 
 1. **Gerenciamento de Biblioteca**: Crie um banco de dados MySQL para gerenciar uma biblioteca, incluindo tabelas para livros, autores e empréstimos.
 - Crie instruções SQL para a criação das tabelas, inserção de dados e consultas para:
-    - Inserção de registros de livros, autores e empréstimos (no mínimo 3 registros em cada tabela).
+    - Inserção de registros de livros, autores e empréstimos (no mínimo 2 registros em cada tabela).
     - Atualização de um registro de livro (por exemplo, para corrigir o título e o autor).
     - Atualização de um registro de empréstimo (por exemplo, para marcar um empréstimo como devolvido).
     - Exclusão de um registro de livro (por exemplo, para remover um livro que não está mais disponível).

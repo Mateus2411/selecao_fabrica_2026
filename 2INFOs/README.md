@@ -2,20 +2,19 @@
 
 ### Inscritos das turmas de 2INFO do Curso Técnico em Informática para Internet
 
-Vocês terão que resolver sete problemas, sendo que cinco deles são relacionados a Lógica de Programação e os outros dois são relacionados a Desenvolvimento Web (HTML + CSS).
+Vocês terão que resolver seis problemas, sendo que cinco deles são relacionados a Lógica de Programação e o outro é relacionado a Desenvolvimento Web (HTML + CSS).
 
-> Os problemas de Lógica de Programação poderão ser resolvidos utilizando linguagem de programação JavaScript ou Python, conforme a preferência de cada inscrito. Já os problemas de Desenvolvimento Web deverão ser resolvidos utilizando HTML e CSS, de forma estática, sem a necessidade de utilizar JavaScript ou outras tecnologias.
+> Os problemas de Lógica de Programação poderão ser resolvidos utilizando linguagem de programação JavaScript ou Python, conforme a preferência de cada inscrito. Já o problema de Desenvolvimento Web devera ser resolvido utilizando HTML e CSS, de forma estática, sem a necessidade de utilizar JavaScript ou outras tecnologias.
 
 Vocês deverão criar três repositórios:
 - Um para os problemas de Lógica de Programação, onde deverão criar um arquivo para cada problema, nomeando-os como `problema1.py` ou `problema1.js`, `problema2.py` ou `problema2.js`, etc.
-- Cada problema de Desenvolvimento Web deverá ser criado em um repositório separado, nomeando os arquivos como `index.html` e `styles.css`. É desejável que seja utilizado o GitHub Pages para hospedar os projetos de Desenvolvimento Web, mas isso não é obrigatório.
+- O problema de Desenvolvimento Web deverá ser criado em um repositório separado, nomeando os arquivos como `index.html` e `styles.css`. É desejável que seja utilizado o GitHub Pages para hospedar o projeto de Desenvolvimento Web, mas isso não é obrigatório.
 
 **Ao final do teste, o envio será da seguinte forma:**
 - Enviar e-mail para o endereço **`fabricadesoftware.araquari@ifc.edu.br`**, com o assunto "Teste Seletivo Fábrica de Software - 2INFOs". No corpo do e-mail você deverá incluir:
     - Seu nome completo
     - O link do repositório de Lógica de Programação
     - O link do repositório do primeiro problema de Desenvolvimento Web (além do link do GitHub Pages, caso tenha utilizado)
-    - O link do repositório do segundo problema de Desenvolvimento Web (além do link do GitHub Pages, caso tenha utilizado)
 
 
 ## Os problemas de Lógica de Programação são:

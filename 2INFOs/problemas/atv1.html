@@ -1,0 +1,32 @@
+<script>
+  /*
+    1. **Calculadora Simples**: Crie uma função que receba dois números e uma operação (adição, subtração, multiplicação ou divisão) e retorne o resultado da operação.
+  */
+
+  const num1 = Number(prompt("Digite um numero"));
+  const num2 = Number(prompt("Digite um segundo numero"));
+  let operacao = prompt(
+    "Escolha uma operação (adição, subtração, multiplicação ou divisão)",
+  )
+    .trim()
+    .toLowerCase();
+  let res = 0;
+  function acao(op) {
+    switch (operacao) {
+      case "adição" || "adicao":
+        return num1 + num2;
+        break;
+      case "subtração" || "subtracao":
+        return num1 - num2;
+        break;
+      case "multiplicação" || "multiplicacao":
+        return num1 * num2;
+        break;
+      case "divisão" || "divisao":
+        return num1 / num2;
+        break;
+    }
+  }
+  res = acao(operacao).toFixed(2)
+  console.log(res)
+</script>

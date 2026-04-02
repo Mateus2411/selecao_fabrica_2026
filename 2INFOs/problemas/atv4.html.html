@@ -1,0 +1,13 @@
+<script>
+  /*4. **Contador de Vogais**: Crie uma função que receba uma string e conte o número de vogais (a, e, i, o, u) presentes na string.*/
+
+  let frase = prompt("fale uma frase");
+  frase = frase.split("");
+  let conter = 0
+  for (let letra of frase) {
+    if (letra === "a" || letra === "e" || letra === "i" || letra === "o" || letra === "u") {
+      conter += 1
+    }
+  }
+  console.log("Vogais presentes: " + conter);
+</script>
